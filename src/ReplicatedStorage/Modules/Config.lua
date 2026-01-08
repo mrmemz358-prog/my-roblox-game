@@ -1,0 +1,1 @@
+print("Replicated Storage Functional")
